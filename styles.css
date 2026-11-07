@@ -337,3 +337,41 @@ body:has(.hero) .service-card.reveal.visible:nth-child(3){transition-delay:.27s}
 @keyframes scrollCue{0%,100%{transform:translateY(-2px);opacity:.75}50%{transform:translateY(4px);opacity:1}}
 @media(max-width:700px){.hero-bottom{margin-top:28px;justify-content:center}.hero-bottom>span{display:none}.scroll-cue{font-size:11px!important}.hero{padding-bottom:24px}}
 @media(prefers-reduced-motion:reduce){.scroll-cue i{animation:none}}
+
+/* Hero scroll cue: anchored in the visual field, not below the fold */
+.hero{position:relative}
+.scroll-cue-floating{position:absolute;z-index:5;bottom:28px;right:max(32px,calc((100vw - 1160px)/2));padding:10px 14px;border:1px solid rgba(208,225,177,.38);background:rgba(19,35,24,.78);backdrop-filter:blur(12px);border-radius:2px}
+.hero-bottom{display:none!important}
+@media(max-width:700px){.scroll-cue-floating{right:22px;bottom:14px;padding:8px 11px;font-size:10px!important}.hero{padding-bottom:68px}}
+/* Service discovery is a guided choice, not a wall of service descriptions */
+.service-chooser{padding:76px 0 88px;background:linear-gradient(145deg,#e9ecdf,#f3f1e7 55%,#dfe6d5);color:#1b2a1d;position:relative;overflow:hidden}
+.service-chooser:after{content:"TH";position:absolute;left:-.04em;bottom:-.36em;font:800 clamp(190px,30vw,390px)/1 var(--latin);letter-spacing:-.1em;color:rgba(60,83,47,.045);pointer-events:none}
+.service-chooser .container{position:relative;z-index:1}
+.chooser-heading{max-width:680px;margin-bottom:36px}
+.chooser-heading .kicker{color:#657d37;font-weight:700}
+.chooser-heading h2{font-size:clamp(38px,5vw,60px);line-height:1.35;margin:18px 0 10px}
+.chooser-heading h2 em,.service-next-step h2 em{font-style:normal;color:#718744}
+.chooser-heading p{font-size:13px;color:#5e6c59;line-height:2}
+.chooser-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.chooser-card{min-height:220px;padding:25px 26px;background:rgba(255,255,255,.53);border:1px solid rgba(67,88,54,.19);display:flex;flex-direction:column;align-items:flex-start;transition:transform .25s,background .25s,border-color .25s;position:relative}
+.chooser-card:hover{transform:translateY(-5px);background:#fff;border-color:#91a46a}
+.chooser-featured{background:#1b3021;color:#f4f2e8;border-color:#1b3021}
+.chooser-featured:hover{background:#243c29;border-color:#829a59}
+.chooser-index{font:10px var(--latin);letter-spacing:.5px;color:#758b4c}
+.chooser-featured .chooser-index{color:#c4d78d}
+.chooser-card h3{font-size:20px;margin:21px 0 8px;line-height:1.5}
+.chooser-card p{font-size:12px;line-height:2;color:#657260;margin:0 0 20px;max-width:470px}
+.chooser-featured p{color:#c1cdb8}
+.chooser-action{margin-top:auto;font-size:11px;font-weight:700;color:#617b36;display:flex;gap:12px;align-items:center}
+.chooser-featured .chooser-action{color:#d6e8a5}
+.chooser-action b,.chooser-bottom b{font:18px var(--latin);transition:transform .2s}
+.chooser-card:hover .chooser-action b{transform:translateX(-4px)}
+.chooser-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:24px;padding-top:20px;border-top:1px solid rgba(67,88,54,.2);font-size:12px;color:#64715d}
+.chooser-bottom a{color:#5b7432;font-weight:700}
+.service-next-step{margin-top:65px;padding:35px 38px;background:linear-gradient(120deg,#e8ecdc,#f5f2e7);color:#1b2a1d;display:flex;align-items:center;justify-content:space-between;gap:30px;border:1px solid rgba(113,135,68,.3)}
+.service-next-step .kicker{color:#718744;font-weight:700}
+.service-next-step h2{font-size:clamp(24px,3vw,36px);line-height:1.5;margin:12px 0}
+.service-next-step p{font-size:12px;color:#62705c;line-height:2;margin:0}
+.service-next-actions{display:flex;flex-direction:column;align-items:flex-start;gap:14px;flex:none}
+.service-next-actions .text-link{color:#5d7538}
+@media(max-width:700px){.service-chooser{padding:55px 0 62px}.chooser-heading{margin-bottom:24px}.chooser-grid{grid-template-columns:1fr;gap:10px}.chooser-card{min-height:190px;padding:20px}.chooser-card h3{font-size:18px;margin:15px 0 6px}.chooser-card p{font-size:11px}.chooser-bottom{align-items:flex-start;flex-direction:column;gap:10px}.service-next-step{padding:24px 20px;display:block;margin-top:42px}.service-next-actions{margin-top:22px}.service-next-actions .btn{width:100%}}
