@@ -106,3 +106,22 @@ a:hover .arrow-mark.arrow-left{transform:translate(-2px,-2px) scaleX(-1)}
 .price-block .price-prefix{color:#c4d19f}
 .price-block .discount{margin:8px 0 0;background:rgba(164,190,76,.16);border:1px solid rgba(164,190,76,.4);color:#c9dc82;padding:6px 10px;font-size:10px}
 @media(max-width:700px){.stat b{font-size:12px!important}.price-block{margin:14px 0 16px}}
+
+
+/* Homepage now reads as one continuous editorial experience, not stacked slides */
+body:has(>main .hero) .intro{background:linear-gradient(180deg,#0f1b13 0%,#111e15 100%);color:#f1f2e8}
+body:has(>main .hero) .intro .kicker{color:#b4c86a}
+body:has(>main .hero) .intro .side-note{color:#9ba891}
+body:has(>main .hero) .intro h2{color:#f1f2e8}
+body:has(>main .hero) .intro h2 em{color:#b4c86a}
+body:has(>main .hero) .intro .intro-text p{color:#b8c2b3}
+body:has(>main .hero) .intro .text-link{color:#c2d77a}
+body:has(>main .hero) .intro .stats{border-color:rgba(235,239,224,.16)}
+body:has(>main .hero) .intro .stat{border-color:rgba(235,239,224,.13)}
+body:has(>main .hero) .intro .stat b{color:#c0d477}
+body:has(>main .hero) .intro .stat span{color:#c1cbbb}
+body:has(>main .hero) .services-preview{background:#111e15}
+body:has(>main .hero) .statement{background:linear-gradient(115deg,#1b2b1b,#243821);color:#f1f2e8;border-top:1px solid rgba(235,239,224,.08)}
+body:has(>main .hero) .statement .kicker{color:#c1d77c}
+body:has(>main .hero) .statement h2 em{color:#c1d77c}
+body:has(>main .hero) .statement:after{opacity:.025}
