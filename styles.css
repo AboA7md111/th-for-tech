@@ -446,3 +446,37 @@ body:has(.hero) .service-card.reveal.visible:nth-child(3){transition-delay:.27s}
  .service-detail ul{grid-column:2;grid-template-columns:1fr;gap:5px}
  .service-next-step{padding:22px 18px;margin-top:34px}
 }
+
+
+/* Service detail cards: match the warm olive tone of the "next step" panel */
+body:has(.service-chooser) .content-section{padding:54px 0 88px}
+body:has(.service-chooser) .service-detail{
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.8fr);
+ gap:18px 30px;align-items:center;margin:0 0 16px;padding:28px 30px;
+ border:1px solid rgba(195,213,140,.2);border-radius:3px;
+ background:linear-gradient(120deg,#1b3021 0%,#243a29 100%);
+ box-shadow:0 12px 30px rgba(0,0,0,.08);scroll-margin-top:110px
+}
+body:has(.service-chooser) .service-detail>div:first-of-type{grid-column:1}
+body:has(.service-chooser) .service-detail>div:last-child{grid-column:2;grid-row:1}
+body:has(.service-chooser) .service-detail h2{font-family:"Tajawal",sans-serif;font-size:25px;font-weight:700;letter-spacing:0;margin:0 0 9px;color:#f3f2e8}
+body:has(.service-chooser) .service-detail p{font-family:"Tajawal",sans-serif;font-size:14px;line-height:1.9;color:#c5d0bf;margin:0}
+body:has(.service-chooser) .service-detail ul{padding:0;margin:0;list-style:none;display:grid;grid-template-columns:1fr;gap:8px}
+body:has(.service-chooser) .service-detail li{font-family:"Tajawal",sans-serif;font-size:13px;line-height:1.8;color:#e0e7d8}
+body:has(.service-chooser) .service-detail li:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#c3d58c;margin-left:10px;vertical-align:middle}
+body:has(.service-chooser) .service-detail .number{display:none}
+body:has(.service-chooser) .service-detail.starter-service{background:linear-gradient(120deg,#1b3021 0%,#243a29 100%);border-color:rgba(195,213,140,.2)}
+body:has(.service-chooser) .service-detail .starter-tag{font-family:"Tajawal",sans-serif;background:rgba(195,213,140,.14);color:#d7e6ac;border:1px solid rgba(195,213,140,.24)}
+body:has(.service-chooser) .service-detail .starter-price{font-family:"Tajawal",sans-serif;color:#d6e5a5}
+body:has(.service-chooser) .service-detail .starter-tag+h2{margin-top:8px}
+body:has(.service-chooser) .chooser-card{border-radius:3px}
+body:has(.service-chooser) .chooser-index{font-family:"Tajawal",sans-serif;font-size:12px;letter-spacing:0}
+body:has(.service-chooser) .chooser-card h3,body:has(.service-chooser) .chooser-card p,body:has(.service-chooser) .chooser-action{font-family:"Tajawal",sans-serif}
+@media(max-width:700px){
+ body:has(.service-chooser) .content-section{padding:32px 0 58px}
+ body:has(.service-chooser) .service-detail{grid-template-columns:1fr;gap:16px;padding:21px 18px;margin-bottom:12px}
+ body:has(.service-chooser) .service-detail>div:first-of-type,body:has(.service-chooser) .service-detail>div:last-child{grid-column:1;grid-row:auto}
+ body:has(.service-chooser) .service-detail h2{font-size:22px}
+ body:has(.service-chooser) .service-detail p{font-size:13px}
+ body:has(.service-chooser) .service-detail li{font-size:12px}
+}
