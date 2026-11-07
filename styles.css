@@ -327,3 +327,13 @@ body:has(.hero) .service-card.reveal.visible:nth-child(3){transition-delay:.27s}
  .promo-copy small{font-size:9px}
  .promo-link{grid-column:1/-1;justify-content:flex-start;padding-top:9px;border-top:1px solid rgba(226,238,207,.14)}
 }
+
+/* A clear invitation to continue beyond the hero */
+.hero-bottom{align-items:center;margin-top:42px}
+.scroll-cue{display:inline-flex;align-items:center;gap:12px;color:#d5e2bd!important;font:600 11px var(--font)!important;letter-spacing:0!important}
+.scroll-cue i{width:22px;height:22px;border:1px solid rgba(207,226,168,.55);border-radius:50%;position:relative;display:inline-block;animation:scrollCue 1.8s ease-in-out infinite}
+.scroll-cue i:after{content:"";position:absolute;width:6px;height:6px;border-right:1.5px solid #d5e2bd;border-bottom:1.5px solid #d5e2bd;transform:rotate(45deg);left:7px;top:5px}
+.scroll-cue:hover{color:#fff!important}
+@keyframes scrollCue{0%,100%{transform:translateY(-2px);opacity:.75}50%{transform:translateY(4px);opacity:1}}
+@media(max-width:700px){.hero-bottom{margin-top:28px;justify-content:center}.hero-bottom>span{display:none}.scroll-cue{font-size:11px!important}.hero{padding-bottom:24px}}
+@media(prefers-reduced-motion:reduce){.scroll-cue i{animation:none}}
