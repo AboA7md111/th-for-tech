@@ -480,3 +480,39 @@ body:has(.service-chooser) .chooser-card h3,body:has(.service-chooser) .chooser-
  body:has(.service-chooser) .service-detail p{font-size:13px}
  body:has(.service-chooser) .service-detail li{font-size:12px}
 }
+
+
+/* Put the service-page introduction and its chooser footer inside the same olive panels */
+body:has(.service-chooser) .chooser-heading{
+ max-width:none;text-align:right;margin:0 0 16px;padding:27px 30px;
+ background:linear-gradient(120deg,#1b3021 0%,#243a29 100%);
+ border:1px solid rgba(195,213,140,.2);border-radius:3px;
+ box-shadow:0 12px 30px rgba(0,0,0,.08)
+}
+body:has(.service-chooser) .chooser-heading h2{margin:10px 0 7px}
+body:has(.service-chooser) .chooser-heading p{margin:0;color:#c5d0bf}
+body:has(.service-chooser) .chooser-bottom{
+ justify-content:space-between;margin-top:16px;padding:17px 22px;
+ background:linear-gradient(120deg,#1b3021 0%,#243a29 100%);
+ border:1px solid rgba(195,213,140,.2);border-radius:3px
+}
+/* Keep the homepage scroll action in the first action row, never at the bottom of the hero */
+.hero-actions .scroll-cue-inline{
+ order:0;flex:0 0 auto;width:auto;min-height:49px;padding:0 14px;
+ margin:0;border:1px solid rgba(208,225,177,.42);
+ background:rgba(195,213,140,.09);border-radius:2px;
+ color:#dce9c5!important;font-size:11px!important
+}
+.hero-actions .scroll-cue-inline i{width:19px;height:19px}
+@media(max-width:700px){
+ body:has(.service-chooser) .chooser-heading{padding:20px 18px;text-align:right;margin-bottom:12px}
+ body:has(.service-chooser) .chooser-heading h2{font-size:27px}
+ body:has(.service-chooser) .chooser-heading p{font-size:11px}
+ body:has(.service-chooser) .chooser-bottom{padding:15px 14px;align-items:center}
+ .hero{padding-bottom:22px}
+ .hero-actions{display:flex;flex-wrap:nowrap;gap:7px;align-items:stretch}
+ .hero-actions .btn{min-height:46px;padding:0 10px;font-size:10px;flex:1 1 0;white-space:nowrap}
+ .hero-actions .scroll-cue-inline{flex:0 0 42px;width:42px;min-width:42px;min-height:46px;padding:0;justify-content:center;gap:0}
+ .hero-actions .scroll-cue-inline span{display:none}
+ .hero-actions .scroll-cue-inline i{width:19px;height:19px}
+}
