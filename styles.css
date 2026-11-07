@@ -229,3 +229,74 @@ body:has(>main .hero) .services-preview .section-top .kicker{
 @media(prefers-reduced-motion:reduce){
  .hero-copy.reveal,.hero-visual.reveal,.hero h1,.hero-copy>p,.hero-actions,.dashboard,.visual-glow,.orbit-one,.orbit-two,.float-card{animation:none!important;transition:none!important;transform:none!important;filter:none!important}
 }
+
+
+/* Motion system refinement: remove noisy global animation, reserve motion for the homepage hero */
+.reveal{opacity:1;transform:none;filter:none;transition:none}
+.reveal.visible{animation:none}
+body:has(.hero) .hero-copy.reveal,body:has(.hero) .hero-visual.reveal,
+body:has(.hero) .intro .reveal,body:has(.hero) .origin-story .reveal,
+body:has(.hero) .services-preview .reveal,body:has(.hero) .statement-inner.reveal{
+ opacity:0;transform:translate3d(0,26px,0);filter:none;
+ transition:opacity .7s ease,transform .8s cubic-bezier(.2,.75,.25,1);
+}
+body:has(.hero) .hero-visual.reveal{transform:translate3d(0,18px,0) scale(.96)}
+body:has(.hero) .reveal.visible{opacity:1;transform:none;filter:none;animation:none}
+body:has(.hero) .hero-visual.reveal.visible{transform:scale(1)}
+/* Keep continuous motion confined to the hero artwork; no pulsing or floating across inner pages. */
+body:not(:has(.hero)) .visual-glow,body:not(:has(.hero)) .visual-orbit,
+body:not(:has(.hero)) .dashboard,body:not(:has(.hero)) .float-card,
+body:not(:has(.hero)) .eyebrow b{animation:none!important}
+body:not(:has(.hero)) .reveal,body:not(:has(.hero)) .reveal.visible{opacity:1;transform:none;filter:none;transition:none;animation:none}
+body:has(.hero) .dashboard{animation:dashboardFloat 7s ease-in-out infinite}
+body:has(.hero) .float-card{animation:floatCard 6s ease-in-out infinite}
+body:has(.hero) .float-b{animation-delay:-3s}
+body:has(.hero) .visual-glow{animation:glowPulse 7s ease-in-out infinite}
+body:has(.hero) .orbit-one{animation:orbit 32s linear infinite}
+body:has(.hero) .orbit-two{animation:orbit 40s linear infinite reverse}
+body:has(.hero) .eyebrow b{animation:pulse 2.5s ease-in-out infinite}
+body:has(.hero) .hero h1,body:has(.hero) .hero-copy>p,body:has(.hero) .hero-actions{animation:none}
+body:has(.hero) .intro .reveal:nth-child(2),body:has(.hero) .origin-story .reveal:nth-child(2),body:has(.hero) .services-preview .reveal:nth-child(2){transition-delay:.08s}
+body:has(.hero) .service-card.reveal.visible:nth-child(1){transition-delay:.05s}
+body:has(.hero) .service-card.reveal.visible:nth-child(2){transition-delay:.16s}
+body:has(.hero) .service-card.reveal.visible:nth-child(3){transition-delay:.27s}
+.origin-story{position:relative;overflow:hidden;background:linear-gradient(115deg,#1a2a20 0%,#243a2b 56%,#34472c 100%);color:#f2f1e8;padding:112px 0}
+.origin-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:9%;align-items:center}
+.origin-year{position:relative;min-height:290px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:30px 34px;border:1px solid rgba(223,235,211,.23);background:linear-gradient(145deg,rgba(230,238,215,.1),rgba(10,20,13,.12));overflow:hidden}
+.origin-year:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(207,222,169,.24);border-radius:50%;left:-70px;bottom:-115px;box-shadow:0 0 0 24px rgba(207,222,169,.035),0 0 0 50px rgba(207,222,169,.025)}
+.origin-label{font-size:12px;color:#c3d29e}
+.origin-year strong{font:800 clamp(88px,12vw,154px)/1 var(--latin);letter-spacing:-10px;color:#d0df9b;margin:16px 0}
+.origin-rule{width:70px;height:3px;background:#a8bd70}
+.origin-caption{font:9px var(--latin);letter-spacing:1px;color:#aebca2;margin-top:22px}
+.origin-copy .kicker{color:#d0df9b;font-size:14px;font-weight:700}
+.origin-copy h2{font-size:clamp(36px,4.6vw,60px);line-height:1.45;margin:24px 0}
+.origin-copy h2 em{font-style:normal;color:#c3d58c}
+.origin-copy>p{max-width:670px;color:#d0d9c9;font-size:14px;line-height:2.25}
+.origin-copy .origin-note{color:#d5e2aa;font-weight:700;margin:24px 0}
+.origin-copy .text-link{color:#e0edb8}
+.hero-offer{display:flex;flex-direction:column;gap:5px;width:min(100%,430px);margin-top:28px;padding:16px 19px;border:1px solid rgba(190,211,130,.36);background:linear-gradient(110deg,rgba(151,177,83,.18),rgba(255,255,255,.035));position:relative;overflow:hidden;transition:background .3s,border-color .3s}
+.hero-offer:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:#c0d58a}
+.hero-offer:hover{background:rgba(151,177,83,.25);border-color:#c0d58a}
+.offer-kicker{font-size:10px;color:#c4d79a}
+.hero-offer>strong{font-size:16px;color:#f4f4e9}
+.hero-offer>strong b{color:#d0e29a;font:800 25px var(--latin);margin-inline-start:4px}
+.hero-offer small{font-size:10px;color:#b7c3b0}
+.offer-arrow{display:flex;align-items:center;gap:9px;color:#d2e3a0;font-size:10px;margin-top:7px}
+.offer-arrow .arrow-mark{width:12px;height:12px}
+.starter-service{background:linear-gradient(100deg,rgba(144,171,79,.13),transparent 75%);border:1px solid rgba(155,181,94,.35);padding:25px;margin-bottom:28px}
+.starter-service .number{font:800 22px var(--latin);color:#d1e39a}
+.starter-tag{display:inline-block;color:#657d35;background:#e4ebd4;padding:5px 9px;font-size:10px;margin-bottom:10px}
+.starter-price{display:inline-block;color:#d2e49d;font:800 24px var(--latin);margin-top:10px}
+.starter-service li{color:#d5ddcd}
+@media(max-width:700px){
+ .origin-story{padding:70px 0}
+ .origin-layout{grid-template-columns:1fr;gap:25px}
+ .origin-year{min-height:185px;padding:20px 24px}
+ .origin-year strong{font-size:90px;letter-spacing:-6px}
+ .origin-copy h2{font-size:39px}
+ .origin-copy>p{font-size:12px}
+ .hero-offer{margin-top:22px;padding:14px}
+ .hero-offer>strong{font-size:14px}
+ .hero-offer>strong b{font-size:23px}
+ .starter-service{padding:17px;grid-template-columns:44px 1fr;gap:12px}
+}
