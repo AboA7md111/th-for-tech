@@ -4,3 +4,17 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Frame-Options: DENY
   Content-Security-Policy: default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+/services/
+/services/*
+  Cache-Control: no-store, max-age=0, must-revalidate
+
+/services/index.html
+  Cache-Control: no-store, max-age=0, must-revalidate
+
+/packages/
+/packages/*
+  Cache-Control: no-store, max-age=0, must-revalidate
+
+/packages/index.html
+  Cache-Control: no-store, max-age=0, must-revalidate
