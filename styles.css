@@ -300,3 +300,30 @@ body:has(.hero) .service-card.reveal.visible:nth-child(3){transition-delay:.27s}
  .hero-offer>strong b{font-size:23px}
  .starter-service{padding:17px;grid-template-columns:44px 1fr;gap:12px}
 }
+
+
+/* Compact editorial price promotion for the homepage */
+.hero-price-promo{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:17px;width:min(100%,520px);margin-top:28px;padding:15px 18px;background:linear-gradient(105deg,#293d25,#1b2b20);border:1px solid rgba(195,218,132,.38);border-radius:4px;position:relative;overflow:hidden}
+.hero-price-promo:before{content:"";position:absolute;inset:0 0 0 auto;width:4px;background:#c4d982}
+.promo-price{display:flex;flex-direction:column;gap:3px;padding-left:15px;border-left:1px solid rgba(226,238,207,.2);white-space:nowrap}
+.promo-price>span{font-size:9px;color:#c5d49e}
+.promo-price strong{font:800 29px/1 var(--latin);color:#e1efb8}
+.promo-price small{font:500 10px var(--font);color:#d0ddbd}
+.promo-copy{display:flex;flex-direction:column;gap:5px}
+.promo-copy b{font-size:13px;color:#f3f3e9}
+.promo-copy small{font-size:10px;line-height:1.8;color:#c2cdb8}
+.promo-link{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:10px;font-weight:700;color:#d8e9a4}
+.promo-link .arrow-mark{width:12px;height:12px}
+.package .old-price{display:flex;align-items:center;gap:8px;margin:13px 0 1px;color:#aebba5;font-size:10px}
+.package .old-price s{font:500 13px var(--latin);color:#aebba5;text-decoration-thickness:1px}
+.package .price-block .price{margin:0!important;font-size:32px}
+.package .discount{display:inline-flex;margin-top:7px;padding:5px 9px;background:rgba(177,199,111,.13);border:1px solid rgba(177,199,111,.28);color:#d0e29a;font-size:10px}
+.statement .btn-light{min-width:210px}
+@media(max-width:700px){
+ .hero-price-promo{grid-template-columns:auto 1fr;gap:12px;margin-top:21px;padding:13px 14px}
+ .promo-price{padding-left:11px}
+ .promo-price strong{font-size:25px}
+ .promo-copy b{font-size:11px}
+ .promo-copy small{font-size:9px}
+ .promo-link{grid-column:1/-1;justify-content:flex-start;padding-top:9px;border-top:1px solid rgba(226,238,207,.14)}
+}
