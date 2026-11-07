@@ -89,3 +89,20 @@ a:hover .arrow-mark.arrow-left{transform:translate(-2px,2px) rotate(-135deg)}
 .arrow-mark.arrow-left{transform:scaleX(-1)}
 a:hover .arrow-mark{transform:translate(2px,-2px)}
 a:hover .arrow-mark.arrow-left{transform:translate(-2px,-2px) scaleX(-1)}
+
+
+/* Typography refinement: compact Latin lettering, clearer editorial homepage */
+.brand-name,.dash-top,.dash-foot,.dash-label,.visual-caption,.hero-bottom,.side-note,.footer-bottom,.contact-overline{letter-spacing:0!important}
+.brand-mark{letter-spacing:-1px!important}
+.dash-top,.dash-foot,.dash-label,.visual-caption,.hero-bottom,.side-note,.footer-bottom{font-family:var(--latin);letter-spacing:0!important}
+.kicker{letter-spacing:0!important}
+.card-no{display:none!important}
+.stat b{font:600 13px var(--font)!important;letter-spacing:0!important}
+.float-icon{font:700 9px var(--latin)!important;letter-spacing:0!important}
+.hero .dash-foot span:last-child{font-size:7px}
+.price-block{margin:16px 0 18px}
+.price-block .old-price{margin:0 0 3px;font:500 12px var(--font);color:#a6b09e;text-decoration:line-through;text-decoration-thickness:1px}
+.price-block .price{margin:0!important}
+.price-block .price-prefix{color:#c4d19f}
+.price-block .discount{margin:8px 0 0;background:rgba(164,190,76,.16);border:1px solid rgba(164,190,76,.4);color:#c9dc82;padding:6px 10px;font-size:10px}
+@media(max-width:700px){.stat b{font-size:12px!important}.price-block{margin:14px 0 16px}}
