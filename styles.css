@@ -353,8 +353,8 @@ body:has(.hero) .service-card.reveal.visible:nth-child(3){transition-delay:.27s}
 .chooser-heading h2 em,.service-next-step h2 em{font-style:normal;color:#718744}
 .chooser-heading p{font-size:13px;color:#5e6c59;line-height:2}
 .chooser-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.chooser-card{min-height:220px;padding:25px 26px;background:rgba(255,255,255,.53);border:1px solid rgba(67,88,54,.19);display:flex;flex-direction:column;align-items:flex-start;transition:transform .25s,background .25s,border-color .25s;position:relative}
-.chooser-card:hover{transform:translateY(-5px);background:#fff;border-color:#91a46a}
+.chooser-card{min-height:220px;padding:25px 26px;background:rgba(225,222,208,.55);border:1px solid rgba(67,88,54,.19);display:flex;flex-direction:column;align-items:flex-start;transition:transform .25s,background .25s,border-color .25s;position:relative}
+.chooser-card:hover{transform:translateY(-5px);background:#e4e1d5;border-color:#91a46a}
 .chooser-featured{background:#1b3021;color:#f4f2e8;border-color:#1b3021}
 .chooser-featured:hover{background:#243c29;border-color:#829a59}
 .chooser-index{font:10px var(--latin);letter-spacing:.5px;color:#758b4c}
@@ -379,14 +379,14 @@ body:has(.hero) .service-card.reveal.visible:nth-child(3){transition-delay:.27s}
 
 /* Mobile-first refinement: keep the discovery cue beside the primary actions */
 .scroll-cue-floating{display:none!important}
-.scroll-cue-inline{display:inline-flex;min-height:46px;padding:0 13px;border:1px solid rgba(208,225,177,.34);background:rgba(255,255,255,.035);gap:9px;white-space:nowrap;border-radius:2px}
+.scroll-cue-inline{display:inline-flex;min-height:46px;padding:0 13px;border:1px solid rgba(208,225,177,.34);background:rgba(225,222,208,.035);gap:9px;white-space:nowrap;border-radius:2px}
 .scroll-cue-inline i{width:19px;height:19px;flex:none}
 .hero-actions{flex-wrap:wrap;align-items:center}
 @media(max-width:700px){
  .hero{padding-bottom:42px}
  .hero-actions{display:flex;gap:9px;align-items:stretch}
  .hero-actions .btn{min-height:48px;padding:0 13px;font-size:11px;flex:1}
- .scroll-cue-inline{order:3;width:100%;justify-content:center;min-height:39px;margin-top:2px;background:rgba(255,255,255,.045)}
+ .scroll-cue-inline{order:3;width:100%;justify-content:center;min-height:39px;margin-top:2px;background:rgba(225,222,208,.045)}
 }
 
 /* Services page: calmer editorial art direction, fewer competing surfaces */
@@ -1173,3 +1173,8 @@ body:has(.service-chooser) .service-next-step{border-radius:8px}
 @media(prefers-reduced-motion:reduce){
  .svc-hero-visual:before,.svc-hero-visual:after,.svc-visual-stamp,.svc-float-chip,.pkg-art-card,.pkg-art-sticker{animation:none!important}
 }
+
+.ui-arrow-forward{transform:rotate(135deg)}
+.svc-visual-caption .ui-arrow{border-color:#aab891;margin:0 6px}
+.statement:after{color:#e7e2d3}
+@media(prefers-reduced-motion:reduce){.ui-arrow{transition:none}}
