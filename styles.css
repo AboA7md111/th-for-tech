@@ -81,3 +81,11 @@ a:hover .arrow-mark{transform:translate(2px,-2px) rotate(45deg)}
 a:hover .arrow-mark.arrow-left{transform:translate(-2px,2px) rotate(-135deg)}
 @media(max-width:1050px){.package-grid-four{grid-template-columns:repeat(2,minmax(0,1fr))}.package ul{min-height:0}}
 @media(max-width:700px){.package-grid-four{grid-template-columns:1fr;gap:15px}.package{padding:23px}.package h2{min-height:0;font-size:20px}.package-desc{min-height:0;font-size:11px}.package ul{min-height:0}.pricing-intro{align-items:flex-start;flex-direction:column;padding:15px}.pricing-intro strong{font-size:15px}.pricing-intro span{font-size:10px}.pricing-bottom-cta{padding:24px;margin-top:45px}.contact-page-grid{grid-template-columns:1fr;gap:12px}.contact-whatsapp-panel{padding:25px}.contact-whatsapp-panel h2{font-size:25px}.contact-number{font-size:22px}.contact-steps{padding:22px 5px}.wa-float{bottom:14px;left:14px;padding:10px 13px;font-size:10px}}
+
+/* Draw arrows with CSS strokes rather than system font glyphs. */
+.arrow-mark{position:relative;width:15px;height:15px;display:inline-block;flex:none;border:0;transform:none;margin-inline-start:4px;vertical-align:middle}
+.arrow-mark:before{content:"";position:absolute;left:1px;bottom:3px;width:12px;height:2px;background:currentColor;transform:rotate(-45deg);transform-origin:left center}
+.arrow-mark:after{content:"";position:absolute;right:0;top:0;width:7px;height:7px;border-top:2px solid currentColor;border-right:2px solid currentColor}
+.arrow-mark.arrow-left{transform:scaleX(-1)}
+a:hover .arrow-mark{transform:translate(2px,-2px)}
+a:hover .arrow-mark.arrow-left{transform:translate(-2px,-2px) scaleX(-1)}
