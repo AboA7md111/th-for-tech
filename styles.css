@@ -516,3 +516,96 @@ body:has(.service-chooser) .chooser-bottom{
  .hero-actions .scroll-cue-inline span{display:none}
  .hero-actions .scroll-cue-inline i{width:19px;height:19px}
 }
+
+
+/* Final service-page visual system: unified Arabic type + distinct olive panels */
+body:has(.service-chooser){font-family:"IBM Plex Sans Arabic",sans-serif}
+body:has(.service-chooser) .page-hero .container,
+body:has(.service-chooser) .chooser-heading,
+body:has(.service-chooser) .chooser-bottom,
+body:has(.service-chooser) .chooser-card,
+body:has(.service-chooser) .service-detail,
+body:has(.service-chooser) .service-next-step{
+ font-family:"IBM Plex Sans Arabic",sans-serif
+}
+body:has(.service-chooser) .page-hero{padding:48px 0 42px}
+body:has(.service-chooser) .page-hero .container{
+ max-width:1160px;padding:27px 30px;border:1px solid rgba(195,213,140,.22);
+ border-radius:8px;background:linear-gradient(120deg,#1b3021 0%,#263d2a 100%);
+ box-shadow:0 16px 36px rgba(0,0,0,.12)
+}
+body:has(.service-chooser) .page-hero h1{font-family:var(--font);font-size:clamp(34px,4.6vw,52px);line-height:1.45;margin:12px 0}
+body:has(.service-chooser) .page-hero p{font-family:var(--font);font-size:14px;line-height:2;color:#d0dac8;margin:0}
+body:has(.service-chooser) .chooser-heading h2,
+body:has(.service-chooser) .chooser-heading p,
+body:has(.service-chooser) .chooser-card h3,
+body:has(.service-chooser) .chooser-card p,
+body:has(.service-chooser) .chooser-index,
+body:has(.service-chooser) .chooser-action,
+body:has(.service-chooser) .chooser-bottom,
+body:has(.service-chooser) .chooser-bottom a,
+body:has(.service-chooser) .service-detail h2,
+body:has(.service-chooser) .service-detail p,
+body:has(.service-chooser) .service-detail li,
+body:has(.service-chooser) .service-detail .starter-tag,
+body:has(.service-chooser) .service-detail .starter-price,
+body:has(.service-chooser) .service-next-step h2,
+body:has(.service-chooser) .service-next-step p{
+ font-family:var(--font)!important;letter-spacing:0
+}
+body:has(.service-chooser) .service-chooser{padding:46px 0 58px}
+body:has(.service-chooser) .chooser-heading{padding:24px 28px;margin-bottom:18px;border-radius:8px}
+body:has(.service-chooser) .chooser-grid{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;
+ border:0;background:transparent
+}
+body:has(.service-chooser) .chooser-card,
+body:has(.service-chooser) .chooser-featured{
+ min-height:205px;padding:23px 25px;border:1px solid rgba(195,213,140,.24);
+ border-radius:8px;background:linear-gradient(135deg,#1b3021 0%,#263d2a 100%);
+ box-shadow:0 12px 28px rgba(0,0,0,.13);color:#f3f2e8
+}
+body:has(.service-chooser) .chooser-card:hover,
+body:has(.service-chooser) .chooser-featured:hover{
+ transform:translateY(-3px);background:linear-gradient(135deg,#243b28,#30472e);
+ border-color:rgba(205,225,155,.55)
+}
+body:has(.service-chooser) .chooser-card h3{font-size:20px;line-height:1.55;font-weight:700}
+body:has(.service-chooser) .chooser-card p{font-size:13px;line-height:2;color:#c7d2c0}
+body:has(.service-chooser) .chooser-action,
+body:has(.service-chooser) .chooser-featured .chooser-action{color:#d9e9a9;font-size:12px}
+body:has(.service-chooser) .chooser-bottom{margin-top:16px;padding:17px 22px;border-radius:8px}
+body:has(.service-chooser) .service-detail{border-radius:8px;padding:28px 30px}
+body:has(.service-chooser) .service-next-step{border-radius:8px}
+@media(max-width:700px){
+ body:has(.service-chooser) .page-hero{padding:28px 0 24px}
+ body:has(.service-chooser) .page-hero .container{padding:21px 18px;border-radius:8px}
+ body:has(.service-chooser) .page-hero h1{font-size:29px;line-height:1.55}
+ body:has(.service-chooser) .page-hero p{font-size:12px;line-height:2}
+ body:has(.service-chooser) .service-chooser{padding:28px 0 38px}
+ body:has(.service-chooser) .chooser-heading{padding:20px 17px;border-radius:8px}
+ body:has(.service-chooser) .chooser-grid{grid-template-columns:1fr;gap:10px}
+ body:has(.service-chooser) .chooser-card,
+ body:has(.service-chooser) .chooser-featured{min-height:0;padding:19px 17px;border:1px solid rgba(195,213,140,.24);border-radius:8px}
+ body:has(.service-chooser) .chooser-card h3{font-size:18px;margin:10px 0 6px}
+ body:has(.service-chooser) .chooser-card p{font-size:12px;line-height:1.9;margin-bottom:12px}
+ body:has(.service-chooser) .chooser-bottom{padding:15px 14px;border-radius:8px}
+ body:has(.service-chooser) .service-detail{border-radius:8px;padding:20px 17px}
+}
+/* The scroll invitation is a visible labeled action directly below the hero copy */
+.hero-copy>.scroll-cue-inline{
+ display:flex;width:max-content;max-width:100%;align-items:center;justify-content:center;
+ gap:13px;min-height:43px;margin:19px 0 17px;padding:0 17px;
+ border:1px solid rgba(205,225,155,.48);border-radius:5px;
+ background:linear-gradient(110deg,rgba(145,169,91,.2),rgba(255,255,255,.055));
+ color:#e4edcf!important;font-family:var(--font)!important;font-size:12px!important;
+ font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.12)
+}
+.hero-copy>.scroll-cue-inline span{display:inline!important}
+.hero-copy>.scroll-cue-inline i{width:21px;height:21px;border-color:rgba(220,236,185,.8)}
+.hero-copy>.scroll-cue-inline i:after{border-color:#e4edcf}
+@media(max-width:700px){
+ .hero-copy>.scroll-cue-inline{width:100%;min-height:44px;margin:16px 0 14px;font-size:12px!important}
+ .hero-copy>.scroll-cue-inline span{display:inline!important}
+ .hero-actions .scroll-cue-inline{display:none!important}
+}
