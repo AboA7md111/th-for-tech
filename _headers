@@ -6,6 +6,8 @@
   Content-Security-Policy: default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
 
 /services/
+  Cache-Control: no-store, max-age=0, must-revalidate
+
 /services/*
   Cache-Control: no-store, max-age=0, must-revalidate
 
@@ -13,6 +15,8 @@
   Cache-Control: no-store, max-age=0, must-revalidate
 
 /packages/
+  Cache-Control: no-store, max-age=0, must-revalidate
+
 /packages/*
   Cache-Control: no-store, max-age=0, must-revalidate
 
