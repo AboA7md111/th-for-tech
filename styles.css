@@ -1072,3 +1072,10 @@ body:has(.service-chooser) .service-next-step{border-radius:8px}
  .svc-window,.svc-window:after,.svc-visual-stamp,.svc-float-chip,.svc-hero-visual:before,.svc-hero-visual:after,.pkg-art-card,.pkg-art-orbit,.pkg-art-sticker{animation:none!important}
  .svc-card,.pkg-card,.pkg-order{transition:none!important}
 }
+
+/* Final tone correction: keep light panels warm, never stark white */
+.services-redesign .svc-window{background:linear-gradient(145deg,#e9e6d9,#d9e0cf);color:#1b2a1d}
+.svc-packages-float{background:#203625;color:#e8eddc;border:1px solid rgba(196,217,138,.32);box-shadow:0 14px 35px rgba(0,0,0,.23)}
+.svc-packages-float .wa-indicator{display:none}
+.svc-packages-float:after{content:"↙";font:16px var(--latin);color:#c4d98a}
+@media(prefers-reduced-motion:reduce){.svc-packages-float{transition:none}}
