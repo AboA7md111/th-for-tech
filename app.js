@@ -32,7 +32,8 @@
       personal:"الباقة الشخصية",
       law:"باقة مكاتب المحاماة",
       nonprofit:"باقة القطاع غير الربحي",
-      enterprise:"باقة المؤسسات"
+      enterprise:"باقة المؤسسات",
+      restaurant:"باقة المطاعم والمقاهي"
     };
     const label=labels[selected];
     const message=label
