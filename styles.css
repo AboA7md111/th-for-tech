@@ -1590,3 +1590,130 @@ body.is-navigating .site-transition-veil{animation:sitePageLeave .34s cubic-bezi
   .svc-catalog-cta .svc-main-btn{width:100%;min-width:0}
   .svc-catalog-cta .svc-quiet-link{justify-content:center;padding:8px 0}
 }
+
+
+/* ===== TH for tech: refined contact palette + restaurant system package ===== */
+.contact-redesign .contact-page-section{
+  background:linear-gradient(135deg,#e8e5d9 0%,#eeece2 52%,#e1e5d8 100%)!important;
+  color:#293329!important;
+}
+.contact-redesign .contact-whatsapp-panel{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(145deg,#f3f1e7 0%,#e2e6d9 100%)!important;
+  color:#293329!important;
+  border:1px solid #cbd2c0!important;
+  box-shadow:0 22px 48px rgba(39,52,35,.09);
+}
+.contact-redesign .contact-whatsapp-panel:before{
+  content:"";
+  position:absolute;
+  width:240px;
+  height:240px;
+  left:-110px;
+  top:-130px;
+  border:1px solid rgba(104,126,78,.17);
+  border-radius:50%;
+  box-shadow:0 0 0 22px rgba(104,126,78,.035),0 0 0 46px rgba(104,126,78,.025);
+  pointer-events:none;
+}
+.contact-redesign .contact-overline{color:#71805b!important}
+.contact-redesign .contact-whatsapp-panel h2{position:relative;color:#263329!important}
+.contact-redesign .contact-whatsapp-panel p{position:relative;color:#596658!important}
+.contact-redesign .contact-number{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:245px;
+  min-height:58px;
+  padding:12px 20px;
+  border:1px solid #c7d0b9;
+  border-radius:14px;
+  background:#dfe5d6;
+  color:#405b37!important;
+  text-align:center!important;
+  direction:ltr;
+  letter-spacing:.035em;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55);
+}
+.contact-redesign .whatsapp-main{
+  position:relative;
+  background:#293b2e!important;
+  color:#f2f0e6!important;
+  border:1px solid #293b2e!important;
+  box-shadow:0 10px 22px rgba(35,55,39,.16);
+}
+.contact-redesign .whatsapp-main:hover{
+  background:#435a3c!important;
+  border-color:#435a3c!important;
+  transform:translateY(-2px);
+}
+.contact-redesign .contact-small-note{color:#687363!important}
+.contact-redesign .contact-steps{color:#293329!important}
+.contact-redesign .contact-steps h2{color:#293329!important}
+.contact-redesign .contact-step{border-color:#d0d4c7!important}
+.contact-redesign .contact-step>b{
+  display:grid;
+  place-items:center;
+  flex:0 0 34px;
+  width:34px;
+  height:34px;
+  padding:0;
+  border:1px solid #d0d8c5;
+  border-radius:50%;
+  background:#e2e7d9;
+  color:#60764f!important;
+}
+.contact-redesign .contact-step strong{color:#344234!important}
+.contact-redesign .contact-step p{color:#687365!important}
+.contact-redesign .contact-back-link{
+  color:#536b43!important;
+  border-bottom-color:#a8b696!important;
+}
+.contact-redesign .wa-float{
+  background:#293b2e!important;
+  color:#f0eee3!important;
+  border:1px solid rgba(236,239,224,.16);
+}
+.contact-redesign .wa-float:hover{background:#435a3c!important}
+@media(max-width:700px){
+  .contact-redesign .contact-whatsapp-panel{padding:24px 20px!important}
+  .contact-redesign .contact-number{display:flex;width:100%;min-width:0;font-size:21px}
+  .contact-redesign .whatsapp-main{width:100%;justify-content:center}
+  .contact-redesign .contact-steps{padding:22px 5px}
+}
+
+.packages-redesign .pkg-card-restaurant{
+  background:linear-gradient(145deg,#e4e8dc 0%,#f0eee4 100%)!important;
+  color:#293329!important;
+  border:1px solid #aebc9c!important;
+  box-shadow:0 16px 36px rgba(42,58,36,.085);
+}
+.packages-redesign .pkg-card-restaurant:hover{border-color:#71875d!important}
+.packages-redesign .pkg-card-restaurant h3{color:#293329!important}
+.packages-redesign .pkg-card-restaurant .pkg-description{color:#5d6b5a!important}
+.packages-redesign .pkg-card-restaurant .pkg-audience{color:#627750!important}
+.packages-redesign .pkg-card-restaurant .pkg-card-index{color:#637b4e!important}
+.packages-redesign .pkg-card-restaurant .pkg-restaurant-flag{
+  background:#dce4d1!important;
+  border-color:#bdcbaa!important;
+  color:#526b40!important;
+}
+.packages-redesign .pkg-card-restaurant .pkg-features li{color:#4f5e4b!important}
+.packages-redesign .pkg-card-restaurant .pkg-features li:before{background:#788e60!important}
+.packages-redesign .pkg-card-restaurant .pkg-details{border-color:#cbd4c2!important}
+.packages-redesign .pkg-card-restaurant .pkg-details summary{color:#506c40!important}
+.packages-redesign .pkg-card-restaurant .pkg-details summary:after{color:#728a57!important}
+.packages-redesign .pkg-card-restaurant .pkg-details p{color:#5e6b5b!important}
+.packages-redesign .pkg-card-restaurant .pkg-order{
+  background:#293b2e!important;
+  color:#f1efe5!important;
+}
+.packages-redesign .pkg-card-restaurant .pkg-order:hover{background:#435a3c!important}
+.packages-redesign .pkg-card-restaurant .pkg-order b.ui-arrow{
+  color:#f1efe5!important;
+  border-color:rgba(241,239,229,.35)!important;
+}
+@media(max-width:700px){
+  .packages-redesign .pkg-card-restaurant{padding:20px 17px}
+}
